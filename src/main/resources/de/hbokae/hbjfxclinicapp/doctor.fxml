@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="468.0" prefWidth="603.0" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.hbokae.hbjfxclinicapp.gui.controller.guidoctor.DoctorController">
+
+    <children>
+      <HBox alignment="CENTER" prefHeight="272.0" prefWidth="605.0">
+         <children>
+            <TableView fx:id="doctorInfo" prefHeight="151.0" prefWidth="482.0">
+              <columns>
+                <TableColumn fx:id="idColumn" prefWidth="92.0" text="ID" />
+                <TableColumn fx:id="nameColumn" prefWidth="127.0" text="Name" />
+                <TableColumn fx:id="specialtyColumn" minWidth="20.0" prefWidth="262.0" text="Fachrichtung" />
+
+              </columns>
+            </TableView>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="96.0" prefWidth="603.0" spacing="20">
+         <children>
+            <Button onAction="#addDoctor" prefHeight="52.0" prefWidth="118.0" text="Hinzufügen">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+            <Button onAction="#editDoctor" prefHeight="52.0" prefWidth="109.0" text="Bearbeiten">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+            <Button onAction="#deleteDoctor" prefHeight="49.0" prefWidth="97.0" text="Löschen">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="133.0" prefWidth="603.0">
+         <children>
+            <Button onAction="#backToDashboard" prefHeight="45.0" prefWidth="190.0" text="Klinic Menü">
+               <font>
+                  <Font size="24.0" />
+               </font></Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>

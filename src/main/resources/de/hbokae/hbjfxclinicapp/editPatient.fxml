@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="355.0" prefWidth="655.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.hbokae.hbjfxclinicapp.gui.controller.guipatient.EditPatientController">
+    <children>
+      <VBox prefHeight="200.0" prefWidth="100.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="53.0" prefWidth="655.0" spacing="20">
+               <children>
+                  <Label prefHeight="39.0" prefWidth="129.0" text="Name:">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label prefHeight="38.0" prefWidth="144.0" text="Alter:">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label contentDisplay="RIGHT" prefHeight="47.0" prefWidth="106.0" text="Geschlecht:">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label prefHeight="38.0" prefWidth="145.0" text="Telefon No:">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+              <HBox prefHeight="52.0" prefWidth="655.0" stylesheets="@styles.css">
+                  <children>
+                      <TextField fx:id="namePatient" promptText="Name">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </TextField>
+                  <Spinner fx:id="agePatient" />
+                      <ComboBox fx:id="genderComboBox" prefWidth="150.0" promptText="Geschlecht" />
+                      <TextField fx:id="phonePatient" promptText="Telefon No" />
+                  </children>
+              </HBox>
+         </children>
+      </VBox>
+        <HBox alignment="CENTER" prefHeight="173.0" prefWidth="655.0" spacing="20">
+            <children>
+                <Button onAction="#savePatientInfo" prefHeight="50.0" prefWidth="125.0" text="Speichern">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+                <Button onAction="#cancelPatientInfo" prefHeight="50.0" prefWidth="125.0" text="Abbrechen">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+            </children>
+        </HBox>
+    </children>
+</VBox>

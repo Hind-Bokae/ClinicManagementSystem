@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="404.0" prefWidth="651.0" styleClass="custom-font-box" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.hbokae.hbjfxclinicapp.gui.controller.guiappointment.EditAppointmentController">
+    <children>
+      <VBox prefHeight="200.0" prefWidth="100.0">
+         <children>
+            <HBox alignment="BOTTOM_RIGHT" prefHeight="60.0" prefWidth="651.0" spacing="20">
+               <children>
+                  <Label contentDisplay="CENTER" prefHeight="23.0" prefWidth="83.0" text="Patient:" textOverrun="WORD_ELLIPSIS">
+                     <font>
+                        <Font size="18.0" />
+                     </font></Label>
+                  <Label alignment="CENTER" prefHeight="23.0" prefWidth="88.0" text="Arzt:">
+                     <font>
+                        <Font size="18.0" />
+                     </font></Label>
+                  <Label alignment="CENTER" prefHeight="23.0" prefWidth="122.0" text="Datum:">
+                     <font>
+                        <Font size="18.0" />
+                     </font></Label>
+                  <Label alignment="CENTER" contentDisplay="RIGHT" prefHeight="23.0" prefWidth="100.0" text="Notiz:">
+                     <font>
+                        <Font size="18.0" />
+                     </font></Label>
+                  <Label prefHeight="23.0" prefWidth="145.0" text="Status:">
+                     <font>
+                        <Font size="18.0" />
+                     </font></Label>
+               </children>
+               <cursor>
+                  <Cursor fx:constant="TEXT" />
+               </cursor>
+            </HBox>
+              <HBox minWidth="582.0" prefHeight="70.0" prefWidth="651.0" stylesheets="@styles.css">
+                  <children>
+                      <ComboBox fx:id="patientIdComboBox" prefHeight="31.0" prefWidth="136.0" promptText="Patient" />
+                      <ComboBox fx:id="doctorIdComboBox" prefHeight="31.0" prefWidth="124.0" promptText="Arzt" />
+                      <DatePicker fx:id="datePicker" prefHeight="26.0" prefWidth="142.0" promptText="Datum" />
+                      <TextField fx:id="noteTextField" prefHeight="26.0" prefWidth="99.0" promptText="Notiz" />
+                      <ComboBox fx:id="statusComboBox" prefHeight="31.0" prefWidth="141.0" promptText="Status" stylesheets="@styles.css" />
+                  </children>
+              </HBox>
+         </children>
+      </VBox>
+        <HBox alignment="CENTER" prefHeight="149.0" prefWidth="600.0" spacing="20">
+            <children>
+                <Button onAction="#saveInToAppointment" prefHeight="50.0" prefWidth="125.0" text="Speichern">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+                <Button onAction="#cancel" prefHeight="52.0" prefWidth="125.0" text="Abbrechen">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+            </children>
+        </HBox>
+    </children>
+</VBox>
